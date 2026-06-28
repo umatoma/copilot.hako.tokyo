@@ -1,7 +1,6 @@
 ---
 on:
   workflow_dispatch:
-  schedule: daily
 
 permissions:
   contents: read
