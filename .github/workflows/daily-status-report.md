@@ -19,6 +19,8 @@ safe-outputs:
 
 Create an upbeat daily status report for the team as a GitHub issue.
 
+Begin the issue body with the greeting `こんにちは`.
+
 - Recent repository activity (issues, PRs, discussions, releases, code changes)
 - Progress tracking, highlights, and blockers
 - Practical recommendations for maintainers
